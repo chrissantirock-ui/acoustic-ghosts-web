@@ -1,6 +1,6 @@
 // __PRECACHE__ and __VERSION__ are filled in by vite.config.ts at build time.
-const CACHE = 'ghosts-52e59d08';
-const PRECACHE = ["./assets/GhostAudioEngine-BepKlEAq.js","./assets/main-BCgWIowq.js","./assets/main-DSSiLiFW.css","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
+const CACHE = 'ghosts-1b1528c0';
+const PRECACHE = ["./assets/GhostAudioEngine-DFus31N3.js","./assets/main-CIMCUVHB.js","./assets/main-CoYCZ-Qv.css","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
